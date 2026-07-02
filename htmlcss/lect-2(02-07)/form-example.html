@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Example</title>
+</head>
+<body>
+     <h1 align="center">Registraion  Form</h1>
+     <form method="post" enctype="multipart/form-data">
+         <table border="1" align="center" cellspacing="10px" cellpadding="10px">
+        <tr>
+            <th>Enter Username</th>
+            <td><input type="text" name="" id="" required></td>
+            <th>Email</th>
+            <td><input type="email" name="" id="" required></td>
+        </tr>
+        <tr>
+            <th>Password:</th>
+            <td><input type="password" name="" id="" required minlength="8"></td>
+            <th>DOB</th>
+            <td><input type="date" name="" id=""></td>
+        </tr>
+        <tr>
+            <th>Upload Profile image</th>
+            <td><input type="file" name="" id=""></td>
+        </tr>
+        <tr>
+            <th>Gender</th>
+            <td><input type="radio" name="gender" id="">Male<input type="radio" name="gender" id="">Female</td>
+            <th>Hobby</th>
+            <td>
+                <input type="checkbox" name="" id="">Music
+                <input type="checkbox" name="" id="">Sports
+                <input type="checkbox" name="" id="">Dance
+            </td>
+        </tr>
+        <tr>
+            <th>Address</th>
+            <td><textarea name="" id=""></textarea></td>
+            <th>City</th>
+            <td>
+                <select name="" id="">
+                    <option value="">Surat</option>
+                    <option value="">Navsari</option>
+                    <option value="">Vapi</option>
+                </select>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="4" align="center"><input type="submit" value="Submit"></td>
+        </tr>
+    </table>
+     </form>
+     <h2>Fileset example</h2>
+     <fieldset>
+        <legend>Extra form inputs</legend>
+        <table>
+            <tr>
+            <th>Color:</th>
+            <td><input type="color" name="" id="">
+            </td></tr>
+            <tr>
+                <th>Qty</th>
+                <td><input type="number" name="" id=""></td>
+            </tr>
+            <tr>
+                <th>Url:</th>
+                <td><input type="url" name="" id=""></td>
+            </tr>
+        </table>
+     </fieldset>
+</body>
+</html>
