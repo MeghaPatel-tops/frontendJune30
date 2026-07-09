@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main{
+            height: 300px;
+            border:1px solid black;
+            display: flex;
+            flex-direction: row;
+            /* flex-wrap: wrap; */
+            justify-content: space-evenly;
+            align-items:center;
+            gap: 10px;
+        }
+        .box{
+            height: 100px;
+            width: 100px;
+            background-color: red;
+           
+        }
+      
+        #box-1{
+            flex-grow: 2;
+        }
+        #box-2{
+            flex-shrink: 2;
+        }
+        #box-3{
+           flex-basis: 400px;
+        }
+        .back{
+            height: 400px;
+            background-image: url(bg_1.jpg);
+            background-size: cover;
+        }
+        nav{
+            height: 100px;
+            background-color: rgba(0,0,0,0.5);
+            padding: 0px 100px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+            font-weight: bolder;
+        }
+        ul{
+            display: flex;
+            gap: 20px;
+        }
+        .logodiv label{
+            font-size: 2em;
+        }
+        li{
+            list-style: none;
+        }
+        button{
+            padding: 10px 20px;
+            background-color: orangered;
+            color: white;
+            border: none;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="box" id="box-1">box-1</div>
+        <div class="box" id="box-2">box-2</div>
+        <div class="box" id="box-3">box-3</div>
+        <div class="box" id="box-4">box-4</div>
+        <div class="box" id="box-5">box-5</div>
+    </div>
+   <div class="back">
+         <nav>
+        <div class="logodiv">
+            <label for="">Feliciano</label>
+        </div>
+        <ul>
+            <li>Nav-Item-1</li>
+            <li>Nav-Item-2</li>
+            <li>Nav-Item-3</li>
+            <li>Nav-Item-4</li>
+            <li id="nav-5"><button>Book a Table</button></li>
+        </ul>
+    </nav>
+   </div>
+</body>
+</html>

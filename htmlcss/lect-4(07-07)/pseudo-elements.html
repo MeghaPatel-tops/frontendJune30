@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p::first-letter{
+            font-size: 2em;
+            font-weight: bolder;
+            color: green;
+        }
+        p::first-line{
+            color: aqua;
+        }
+        h1::before{
+            content: '☀';
+        }
+         h1::after{
+            content: '☀';
+        }
+        #txt1::placeholder{
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome to app</h1>
+    <p>
+        Lorem ipsum dolor sit amet consectetur
+        <br> adipisicing elit. Dolorum nemo quas ad officiis quo amet illum error enim cum possimus aliquam laborum sapiente, fuga quasi accusamus in quam aspernatur dolores!
+    </p>
+    <input type="text" name="" id="txt1" placeholder="Enter UserName">
+</body>
+</html>
