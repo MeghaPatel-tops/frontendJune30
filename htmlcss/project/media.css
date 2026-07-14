@@ -1,0 +1,29 @@
+@media screen and (max-width:768px) {
+    nav{
+        padding:20px;
+        flex-direction: column;
+        align-items: flex-start;
+        height: auto;
+    }
+    .logo-div{
+        width: 100%;
+        border-bottom: 2px solid white;
+    }
+    ul{
+        margin-top: 20px;
+        flex-direction: column;
+        gap: 10px;
+    }
+    .hero-text{
+    padding: 50px 20px;
+    }
+    h1{
+        font-size: 2em;
+    }
+    p{
+        font-size: 1em;
+    }
+    .hero-text button{
+        font-size: 0.8em;
+    }
+}

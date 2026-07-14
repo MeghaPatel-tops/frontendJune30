@@ -1,0 +1,65 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Nunito", sans-serif;
+    list-style: none;
+    text-decoration: none;
+}
+
+.hero{
+    height: 600px;
+    width: 100%;
+    background-image:url(images/bg2.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    color: white;
+   
+}
+nav{
+    padding:  0px 100px;
+     height: 80px;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     background-color: rgba(0, 0, 0, 0.2);
+}
+ul{
+    display: flex;
+    gap: 50px;
+}
+ul li a{
+    color: white;
+}
+.logo-div label{
+      font-size: 2em;
+      font-weight: bold;
+}
+
+.hero-text{
+    padding: 100px 100px;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  
+   
+}
+h1{
+     font-size: 4em;
+}
+p{
+    font-size: 1.5em;
+}
+.hero-text button{
+     padding: 10px 20px;
+     background-color: transparent;
+     border: 2px solid white;
+     color: white;
+     border-radius: 5px;
+     font-size: 1em;
+}
+.hero-text button:hover{
+   background-color:white;
+   color: black;
+}
