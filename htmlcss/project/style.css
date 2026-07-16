@@ -14,15 +14,21 @@
     background-repeat: no-repeat;
     background-size: 100% 100%;
     color: white;
+
    
 }
 nav{
+    width: 100%;
     padding:  0px 100px;
      height: 80px;
      display: flex;
      justify-content: space-between;
      align-items: center;
      background-color: rgba(0, 0, 0, 0.2);
+     position: fixed;
+     top: 0;
+      z-index: 1000;
+
 }
 ul{
     display: flex;
@@ -62,4 +68,98 @@ p{
 .hero-text button:hover{
    background-color:white;
    color: black;
+}
+.bg-light{
+    background-color: rgb(224, 213, 213);
+    padding: 100px 50px;
+    
+}
+.sub-head{
+    font-size: 3em;
+    color: blue;
+    font-weight: bolder;
+}
+.movie-div{
+    position: relative;
+     
+}
+#movie,#web,#Anime{
+    scroll-margin-top: 90px;
+}
+.movie-row{
+    padding: 50px ;
+    display: flex;
+    gap: 50px;
+    overflow: scroll;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+   
+}
+
+.web-row{
+    padding: 50px;
+    display: flex;
+    gap: 30px;
+    
+}
+.web-col{
+     border-radius: 20px;
+     box-shadow: 3px 3px 3px black;
+}
+.web-image img{
+    width: 100%;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+.web-text{
+    padding: 30px;
+    text-align: center;
+}
+
+.anime-div{
+    position: relative;
+   
+}
+.anime-row{
+    padding: 50px;
+     display: grid;
+     gap: 50px;
+    grid-template-columns: repeat(3,1fr);
+}
+.video-tag video{
+    width: 100%;
+    border-radius: 20px;
+
+}
+.bg-dark{
+    background-color: rgb(17, 17, 80);
+    padding: 100px;
+    color: white;
+}
+.row{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+}
+.row ul{
+    display: flex;
+    flex-direction: column;
+}
+.contact-form{
+    border: 5px solid white;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    
+}
+.form-div{
+    padding: 20px 0px;
+}
+.form-div,input,text,textarea{
+    width: 100%;
+    padding: 5px 10px;
+    border-radius: 20px;
+    border: none;
+    
 }

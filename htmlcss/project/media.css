@@ -4,6 +4,7 @@
         flex-direction: column;
         align-items: flex-start;
         height: auto;
+        position: relative;
     }
     .logo-div{
         width: 100%;
@@ -26,4 +27,21 @@
     .hero-text button{
         font-size: 0.8em;
     }
+    .web-row{
+        padding: 10px;
+        flex-direction: column;
+    }
+    .anime-row{
+        grid-template-columns: 1fr;
+    }
+    /* #hero-text,#movie,#web,#Anime{
+        position: static;
+    } */
+     .bg-dark{
+        padding: 20px;
+     }
+     .row{
+        
+        grid-template-columns: 1fr;
+     }
 }
